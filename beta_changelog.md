@@ -1,3 +1,6 @@
+# Version 0.25.0
+- NEW: menu to lock zoom and scrolling.
+
 # Version 0.24.3
 - FIX: laser not working with mouse.
 - FIX: restore textbox dimensions on undo.
