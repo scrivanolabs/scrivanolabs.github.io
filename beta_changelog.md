@@ -1,3 +1,6 @@
+# Version 0.25.1
+- NEW: input stabilisation for ink strokes
+  
 # Version 0.25.0
 - NEW: menu to lock zoom and scrolling.
 
