@@ -1,3 +1,10 @@
+# Version 0.25.2
+- NEW: pan tool for scrolling only.
+- NEW: dialog to export a selection of pages.
+- FIX: rendering of ink strokes with sharp turns.
+- FIX: rendering of PDF documents at different zoom levels.
+- Minor UI adjustments for better consistency.
+
 # Version 0.25.1
 - NEW: input stabilisation for ink strokes
   
