@@ -1,3 +1,14 @@
+# Version 0.25.3
+- NEW: Input stabilisation for ink strokes.
+- NEW: Menu to lock zoom and scrolling.
+- NEW: Pan tool for scrolling only.
+- NEW: Dialog to export a selection of pages.
+- FIX: Rendering of ink strokes with sharp turns.
+- FIX: Rendering of PDF documents at different zoom levels.
+- Performance improvements for smoother scrolling/zooming.
+- Reduced memory consumption when rendering PDFs.
+- Minor UI adjustments for better consistency.
+  
 # Version 0.24.6
 - FIX: rare crash while using undo button.
 - Further improvements for pen input handling on Windows.
