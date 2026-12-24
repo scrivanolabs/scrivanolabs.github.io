@@ -1,3 +1,9 @@
+# Version 0.25.4
+- NEW: shortcuts for insert/delete page commands.
+- FIX: ctrl+drag to zoom using a mouse.
+- FIX: content drift when scrolling with fractional scaling.
+- Other minor improvements.
+
 # Version 0.25.3
 - NEW: Input stabilisation for ink strokes.
 - NEW: Menu to lock zoom and scrolling.
