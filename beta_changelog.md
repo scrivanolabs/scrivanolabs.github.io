@@ -1,3 +1,12 @@
+# Version 0.26.1
+- FIX: restore custom cursor correctly when leaving the app window.
+- Further reduced startup time.
+  
+# Version 0.26.0
+- FIX: show zoom indicator when scrolling with touchpads/mice.
+- FIX: save/restore document position on shutdown/startup.
+- Reduce app startup time on Windows.
+  
 # Version 0.25.2
 - NEW: pan tool for scrolling only.
 - NEW: dialog to export a selection of pages.
